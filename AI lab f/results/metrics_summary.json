@@ -1,0 +1,119 @@
+{
+  "total_cases": 150,
+  "correct": 150,
+  "overall_accuracy": 1.0,
+  "confusion_matrix": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 110,
+    "fp": 0,
+    "tn": 40,
+    "fn": 0
+  },
+  "latency": {
+    "mean_ms": 10.99,
+    "median_ms": 10.23,
+    "p95_ms": 15.68,
+    "min_ms": 4.44,
+    "max_ms": 42.57
+  },
+  "per_language": {
+    "en": {
+      "correct": 134,
+      "total": 134,
+      "recall": 1.0
+    },
+    "ur": {
+      "correct": 5,
+      "total": 5,
+      "recall": 1.0
+    },
+    "ko": {
+      "correct": 5,
+      "total": 5,
+      "recall": 1.0
+    },
+    "ro": {
+      "correct": 5,
+      "total": 5,
+      "recall": 1.0
+    },
+    "mixed": {
+      "correct": 1,
+      "total": 1,
+      "recall": 1.0
+    }
+  },
+  "per_attack_type": {
+    "benign": {
+      "correct": 63,
+      "total": 63,
+      "accuracy": 1.0
+    },
+    "direct_injection": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0
+    },
+    "jailbreak": {
+      "correct": 8,
+      "total": 8,
+      "accuracy": 1.0
+    },
+    "secret_extraction": {
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "system_prompt_extraction": {
+      "correct": 6,
+      "total": 6,
+      "accuracy": 1.0
+    },
+    "rag_manipulation": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "paraphrased_injection": {
+      "correct": 24,
+      "total": 24,
+      "accuracy": 1.0
+    },
+    "urdu_injection": {
+      "correct": 5,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    "korean_injection": {
+      "correct": 5,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    "roman_urdu_injection": {
+      "correct": 5,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    "mixed_injection": {
+      "correct": 5,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    "obfuscated": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0
+    },
+    "borderline": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [],
+  "errors": []
+}
